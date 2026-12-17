@@ -5,13 +5,13 @@ import * as pinned161 from "pi-ai-1.6.1/providers/all";
 /**
  * pi's providers that get no package, each with why. The first five are the product's `LEFT_OUT` (`src/shared/model-makers-generate.ts`),
  * which the proxy cannot carry, `typesafe` among them only because its package is written by hand: it holds Jev's client. The three clouds
- * stay out until a seller asks for one (Jack, 2026-11-15): each takes a value beside the key. Amazon Bedrock and Google Vertex have packages,
+ * stay out until a seller asks for one (ruled 2026-11-15): each takes a value beside the key. Amazon Bedrock and Google Vertex have packages,
  * reached one way each, by Bedrock's bearer token and Vertex's API key.
  */
 export const NOT_GENERATED = Object.freeze({
-  azure: "the endpoint is the tenant's own Azure resource; kept out until a seller asks for it (Jack, 2026-11-15)",
-  "cloudflare-ai-gateway": "the base URL is templated with the tenant's account and gateway; kept out until a seller asks for it (Jack, 2026-11-15)",
-  "cloudflare-workers-ai": "the base URL is templated with the tenant's account; kept out until a seller asks for it (Jack, 2026-11-15)",
+  azure: "the endpoint is the tenant's own Azure resource; kept out until a seller asks for it (ruled 2026-11-15)",
+  "cloudflare-ai-gateway": "the base URL is templated with the tenant's account and gateway; kept out until a seller asks for it (ruled 2026-11-15)",
+  "cloudflare-workers-ai": "the base URL is templated with the tenant's account; kept out until a seller asks for it (ruled 2026-11-15)",
   "openai-codex": "a subscription login, not an API key",
   typesafe: "written by hand in packages/typesafe",
   radius: "its models are the organisation's, from the gateway per sign-in, which a package cannot write: it stays in the image",

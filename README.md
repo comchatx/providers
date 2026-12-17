@@ -53,7 +53,7 @@ A card the product gains with no provider's package costs, as the tests stand to
    - **`npm install`.** Run it after `generate`, and commit `package-lock.json` with the packages: each package is a workspace, so a package added or removed changes the lock, and `npm ci` refuses a lock that does not match.
    - **The trust loop.** The new package's name joins the loop below, in its place in the order, and a removed card's leaves it; `test/publish.test.ts` holds the loop to the packages npm has never held.
 2. **The product, a pull request.** The card joins `src/shared/maker-cards.json`'s `packaged`, whose test fails until it does, and `provider-packages.test.ts`'s count of 27 moves with it.
-3. **Jack's steps.** The merge sentences; the token check above; a press of Run workflow on `publish-bootstrap.yml`.
+3. **The owner's steps.** The merge sentences; the token check above; a press of Run workflow on `publish-bootstrap.yml`.
 4. **At the card's first later release.** Its `npm trust` line, below, in the same sitting as its tag.
 
 Nothing checks that the two repositories agree: each repository's tests hold its own copy, so a card can be named in the product and never published here, or published and never trusted, while both test runs pass. Its later versions go out by a tag, as every package's do.
