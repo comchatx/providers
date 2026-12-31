@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/openai",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "OpenAI in pi, through the ComChatX box's model proxy.",
   "license": "MIT",
   "author": "ComChatX",
